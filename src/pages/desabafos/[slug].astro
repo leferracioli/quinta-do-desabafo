@@ -24,6 +24,8 @@ import Voz from '../../components/artigo/Voz.astro';
 import Desabafo from '../../components/artigo/Desabafo.astro';
 import Pendente from '../../components/artigo/Pendente.astro';
 import Pergunta from '../../components/artigo/Pergunta.astro';
+import Galeria from '../../components/artigo/Galeria.astro';
+import Foto from '../../components/artigo/Foto.astro';
 
 export async function getStaticPaths() {
   const artigos = await getArtigos();
@@ -89,7 +91,7 @@ const jsonLd = grafoArtigo(artigo, Astro.site!, new URL(imagemOg, Astro.site).hr
 
       <div class="corpo">
         <Indice itens={itens} variante="movel" />
-        <Content components={{ Ref, Nota, Dado, Citacao, Vozes, Voz, Desabafo, Pendente, Pergunta }} />
+        <Content components={{ Ref, Nota, Dado, Citacao, Vozes, Voz, Desabafo, Pendente, Pergunta, Galeria, Foto }} />
       </div>
 
       <div class="corpo fim">
